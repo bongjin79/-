@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary-color, #26C6DA);
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --primary-color: #26C6DA;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+}
